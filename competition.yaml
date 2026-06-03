@@ -1,0 +1,65 @@
+# VM Scheduling Codabench Bundle
+
+version: 2
+title: 虚拟机调度及迁移
+description: 面向云数据中心的虚拟机资源规划、调度与迁移优化。
+image: Logo.png
+registration_auto_approve: True
+docker_image: discreteopt/runtime:py312
+
+terms: pages/terms.md
+pages:
+  - title: 赛题与数据
+    file: pages/problem_and_data.md
+  - title: 代码规范
+    file: pages/codes.md
+  - title: 提交说明
+    file: pages/submission.md
+
+phases:
+  - index: 0
+    name: 大作业
+    start: 2026-06-01
+    end: 2026-07-01
+    max_submissions_per_day: 50
+    max_submissions: 2000
+    starting_kit: starting_kit/
+    public_data: public_data/
+    tasks:
+      - 0
+
+tasks:
+  - index: 0
+    name: 虚拟机调度及迁移
+    description: 在满足资源约束和迁移规则的前提下，最小化服务器采购成本与运行能耗成本。
+    input_data: input_data/
+    reference_data: output/
+    scoring_program: scoring_program/
+    ingestion_program: ingestion_program/
+
+leaderboards:
+  - index: 0
+    title: 评分结果
+    key: main_leaderboard
+    submission_rule: "Force_Latest_Multiple"
+    columns:
+      - index: 0
+        title: Total Cost
+        key: total_cost
+        sorting: asc
+        precision: 0
+      - index: 1
+        title: Hardware Cost
+        key: hardware_cost
+        sorting: asc
+        precision: 0
+      - index: 2
+        title: Energy Cost
+        key: energy_cost
+        sorting: asc
+        precision: 0
+      - index: 3
+        title: Valid
+        key: valid
+        sorting: desc
+        precision: 0

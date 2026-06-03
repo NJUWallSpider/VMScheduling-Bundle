@@ -1,0 +1,41 @@
+{
+  "valid": true,
+  "reason": null,
+  "reference_dir": "/Users/bhz/Code/VMScheduling-Bundle/output",
+  "prediction_dir": "/Users/bhz/Code/VMScheduling-Bundle/sample_result_submission",
+  "instances": [
+    {
+      "instance": "training-1.txt",
+      "output_file": "training-1.txt.out",
+      "valid": true,
+      "hardware_cost": 3575676903,
+      "energy_cost": 782289541,
+      "total_cost": 4357966444,
+      "server_count": 80000,
+      "live_vm_count_end": 24427,
+      "purchase_line_count": 6594,
+      "migration_count": 0,
+      "deployment_count": 80000,
+      "day_count": 800
+    },
+    {
+      "instance": "training-2.txt",
+      "output_file": "training-2.txt.out",
+      "valid": true,
+      "hardware_cost": 4415922844,
+      "energy_cost": 524485160,
+      "total_cost": 4940408004,
+      "server_count": 100000,
+      "live_vm_count_end": 20043,
+      "purchase_line_count": 5747,
+      "migration_count": 0,
+      "deployment_count": 100000,
+      "day_count": 1000
+    }
+  ],
+  "totals": {
+    "hardware_cost": 7991599747,
+    "energy_cost": 1306774701,
+    "total_cost": 9298374448
+  }
+}

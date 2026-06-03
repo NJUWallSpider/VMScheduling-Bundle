@@ -1,0 +1,9 @@
+----------------------------------------------
+VM Scheduling Ingestion started.
+----------------------------------------------
+[*] Running training-1.txt
+[*] Running training-2.txt
+[*] Wrote run summary to /Users/bhz/Code/VMScheduling-Bundle/sample_result_submission/run_summary.json
+----------------------------------------------
+VM Scheduling Ingestion finished.
+----------------------------------------------

@@ -1,0 +1,7 @@
+{
+  "status": "success",
+  "error": "",
+  "timeout_seconds": 90,
+  "result_files": "training-1.txt.out training-2.txt.out ",
+  "run_log": "/Users/bhz/Code/VMScheduling-Bundle/sample_result_submission/run.log"
+}
